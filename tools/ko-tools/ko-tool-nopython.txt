@@ -1,0 +1,1 @@
+Python을 찾을 수 없습니다. Python을 설치하거나 PATH에 추가하세요.
